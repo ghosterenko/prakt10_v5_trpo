@@ -1,0 +1,50 @@
+﻿<Window x:Class="prakt10.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:prakt10"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="300"/>
+        </Grid.ColumnDefinitions>
+
+        <ListView x:Name="lvProfiles" Grid.Column="0" Margin="8">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel>
+                        <TextBlock Text="{Binding Name}"/>
+                        <TextBlock Text="{Binding Source}"/>
+                        <TextBlock Text="{Binding Target}"/>
+                    </StackPanel>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <StackPanel Grid.Column="1" Margin="8">
+            <TextBlock Text="Название"/>
+            <TextBox x:Name="txtName" Margin="0,2,0,8"/>
+
+            <TextBlock Text="Исходная папка"/>
+            <DockPanel Margin="0,2,0,8">
+                <Button Content="..." DockPanel.Dock="Right" Width="28" Click="BrowseSource"/>
+                <TextBox x:Name="txtSource"/>
+            </DockPanel>
+
+            <TextBlock Text="Целевая папка"/>
+            <DockPanel Margin="0,2,0,12">
+                <Button Content="..." DockPanel.Dock="Right" Width="28" Click="BrowseTarget"/>
+                <TextBox x:Name="txtTarget"/>
+            </DockPanel>
+
+            <Button Content="Добавить" Click="AddProfile" Margin="0,0,0,6"/>
+            <Button Content="Дублировать" Click="Duplicate" Margin="0,0,0,6"/>
+            <Button Content="Копировать файлы" Click="Backup"/>
+
+            <TextBlock x:Name="txtStatus" Text="Готов" Margin="0,12,0,0"/>
+        </StackPanel>
+    </Grid>
+</Window>

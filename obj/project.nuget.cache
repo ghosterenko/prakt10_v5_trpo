@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "5Cl+6M4FOo0=",
+  "success": true,
+  "projectFilePath": "C:\\files\\prakt10\\prakt10.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\senya\\.nuget\\packages\\materialdesigncolors\\5.4.0\\materialdesigncolors.5.4.0.nupkg.sha512",
+    "C:\\Users\\senya\\.nuget\\packages\\materialdesignthemes\\5.4.0\\materialdesignthemes.5.4.0.nupkg.sha512",
+    "C:\\Users\\senya\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.142\\microsoft.xaml.behaviors.wpf.1.1.142.nupkg.sha512"
+  ],
+  "logs": []
+}
