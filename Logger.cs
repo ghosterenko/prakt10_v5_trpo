@@ -5,7 +5,7 @@ using System.Text;
 
 namespace prakt10
 {
-    public sealed class Logger
+    public class Logger
     {
         private static Logger ins;
 
